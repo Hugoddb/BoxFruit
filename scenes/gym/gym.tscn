@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://eiqx5i7o0jxb"]
+
+[node name="Gym" type="Node2D" unique_id=1449055130]
+
+[node name="Label" type="Label" parent="." unique_id=674759688]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "GYM"
