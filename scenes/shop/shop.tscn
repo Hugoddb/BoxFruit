@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://b50udlwlgwsx3"]
 
 [ext_resource type="Script" uid="uid://c1djnisrugs8a" path="res://scripts/shop/shop.gd" id="1_100s2"]
+[ext_resource type="Texture2D" uid="uid://dm518of48n6k6" path="res://assets/fond_shop.png" id="2_qaxay"]
+[ext_resource type="PackedScene" uid="uid://c331ofixieowa" path="res://scenes/shop/glove_slot.tscn" id="3_7lxhl"]
+[ext_resource type="Resource" uid="uid://dtoh3ys06ak7a" path="res://resources/gloves/basic.tres" id="4_ge4d2"]
+[ext_resource type="Resource" uid="uid://d36a84i542ggc" path="res://resources/gloves/blue.tres" id="5_xcdpw"]
+[ext_resource type="Resource" uid="uid://ck1mag6pxv1tp" path="res://resources/gloves/red.tres" id="6_tp26b"]
+[ext_resource type="Resource" uid="uid://by57l7ku6l8ds" path="res://resources/gloves/banana.tres" id="7_vk20h"]
+[ext_resource type="PackedScene" uid="uid://n8p35tup1qa1" path="res://scenes/ui/hud.tscn" id="8_xcdpw"]
 
 [node name="Shop" type="Control" unique_id=1132405691]
 layout_mode = 3
@@ -11,14 +18,19 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_100s2")
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=932487972]
+position = Vector2(240, 136)
+texture = ExtResource("2_qaxay")
+
 [node name="Label" type="Label" parent="." unique_id=1165348392]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -13.5
-offset_right = 13.5
-offset_bottom = 12.0
+offset_left = 164.0
+offset_top = 245.0
+offset_right = 220.0
+offset_bottom = 259.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 14
 text = "SHOP"
@@ -36,5 +48,67 @@ offset_right = 37.0
 offset_bottom = -6.0
 grow_vertical = 0
 text = "Back"
+
+[node name="GloveSlot" parent="." unique_id=1406446340 instance=ExtResource("3_7lxhl")]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.52500004
+anchor_top = 0.56700003
+anchor_right = 0.52500004
+anchor_bottom = 0.56700003
+offset_left = -202.00002
+offset_top = -112.09001
+offset_right = -138.00002
+offset_bottom = -36.09001
+grow_horizontal = 1
+grow_vertical = 1
+glove = ExtResource("4_ge4d2")
+
+[node name="GloveSlot2" parent="." unique_id=419879168 instance=ExtResource("3_7lxhl")]
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 135.0
+offset_top = 41.0
+offset_right = 199.0
+offset_bottom = 117.0
+grow_horizontal = 1
+grow_vertical = 1
+glove = ExtResource("5_xcdpw")
+
+[node name="GloveSlot3" parent="." unique_id=959511970 instance=ExtResource("3_7lxhl")]
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 231.0
+offset_top = 42.0
+offset_right = 295.0
+offset_bottom = 118.0
+grow_horizontal = 1
+grow_vertical = 1
+glove = ExtResource("6_tp26b")
+
+[node name="GloveSlot4" parent="." unique_id=811146520 instance=ExtResource("3_7lxhl")]
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 320.0
+offset_top = 40.0
+offset_right = 384.0
+offset_bottom = 116.0
+grow_horizontal = 1
+grow_vertical = 1
+glove = ExtResource("7_vk20h")
+
+[node name="HUD" parent="." unique_id=38320169 instance=ExtResource("8_xcdpw")]
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

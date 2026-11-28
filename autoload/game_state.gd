@@ -1,8 +1,13 @@
 extends Node
 
 signal new_money(valeur: int)
-var money: int = 0
+signal glove_changed(glove: GloveData)
 
+var money: int = 4000
+var equipped_glove: GloveData = null
+var owned_gloves: Array[GloveData] = []
+
+#Espace sous
 func add_money(amount: int) -> void:
 	money += amount
 	new_money.emit(money)
@@ -15,3 +20,25 @@ func spend_money(amount: int) -> bool:
 	money -= amount
 	new_money.emit(money)
 	return true
+
+#Espace gants
+func owns(glove: GloveData) -> bool:
+	if glove in owned_gloves:
+		return true
+	return false
+
+func buy_glove(glove: GloveData) -> bool:
+	if owns(glove):
+		return false
+	if money < glove.price:
+		return false
+	spend_money(glove.price)
+	owned_gloves.append(glove)
+	equip_glove(glove)
+	return true
+
+func equip_glove(glove: GloveData) -> void:
+	if not owns(glove):
+		return
+	equipped_glove = glove
+	glove_changed.emit(glove)
