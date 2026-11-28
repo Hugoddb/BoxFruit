@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dy21wovp07x3q" path="res://scripts/menu/main_menu.gd" id="1_nl8w3"]
 [ext_resource type="Texture2D" uid="uid://cdl6g7oh4eqhj" path="res://assets/ui/menu/sprite_button_play0.png" id="2_kiqgm"]
+[ext_resource type="Texture2D" uid="uid://ccjm6pijfg5b4" path="res://assets/fond_version2.png" id="2_p1nwe"]
 [ext_resource type="Texture2D" uid="uid://e6qc45nokul1" path="res://assets/ui/menu/sprite_button_play2.png" id="3_hj162"]
 [ext_resource type="Texture2D" uid="uid://de3ucguas2u31" path="res://assets/ui/menu/sprite_button_play1.png" id="4_xn6kt"]
 [ext_resource type="Texture2D" uid="uid://jmhjucqmftbe" path="res://assets/ui/menu/sprite_button_settings0.png" id="5_isoef"]
@@ -22,6 +23,12 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_nl8w3")
 metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1108567116]
+modulate = Color(0.12, 0.12, 0.12, 1)
+position = Vector2(239.99998, 134.25)
+scale = Vector2(1.4999999, 1.4972222)
+texture = ExtResource("2_p1nwe")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=421690893]
 layout_mode = 1
