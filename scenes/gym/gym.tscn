@@ -1,47 +1,57 @@
 [gd_scene format=3 uid="uid://eiqx5i7o0jxb"]
 
 [ext_resource type="Script" uid="uid://sdfpvwrge1v2" path="res://scripts/gym/gym.gd" id="1_ih2u8"]
+[ext_resource type="Texture2D" uid="uid://ccjm6pijfg5b4" path="res://assets/fond_version2.png" id="2_w02y4"]
 [ext_resource type="PackedScene" uid="uid://n8p35tup1qa1" path="res://scenes/ui/hud.tscn" id="2_y08fo"]
 
 [node name="Gym" type="Node2D" unique_id=1449055130]
 script = ExtResource("1_ih2u8")
 
+[node name="Background" type="Sprite2D" parent="." unique_id=362872963]
+position = Vector2(239.5, 133.5)
+scale = Vector2(1.503125, 1.4722222)
+texture = ExtResource("2_w02y4")
+
 [node name="TrainingZone" type="Button" parent="." unique_id=242651662]
+custom_minimum_size = Vector2(66, 24)
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 29.0
-offset_top = 140.0
-offset_right = 57.0
-offset_bottom = 160.0
+offset_left = 365.0
+offset_top = 233.0
+offset_right = 461.0
+offset_bottom = 257.0
 grow_vertical = 2
 text = "Train
 "
 
 [node name="RingZone" type="Button" parent="." unique_id=1597432344]
-offset_left = 435.0
-offset_top = 136.0
-offset_right = 463.0
-offset_bottom = 156.0
+custom_minimum_size = Vector2(66, 24)
+offset_left = 193.0
+offset_top = 62.0
+offset_right = 289.0
+offset_bottom = 86.0
 text = "Fight"
 
 [node name="ShopZone" type="Button" parent="." unique_id=1192019921]
-offset_left = 211.0
-offset_top = 74.0
-offset_right = 239.0
-offset_bottom = 94.0
+custom_minimum_size = Vector2(66, 24)
+offset_left = 26.0
+offset_top = 172.0
+offset_right = 122.0
+offset_bottom = 196.0
 text = "Shop"
 
 [node name="BackButton" type="Button" parent="." unique_id=948172511]
+custom_minimum_size = Vector2(66, 24)
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 29.0
-offset_top = 235.0
-offset_right = 52.0
-offset_bottom = 255.0
+offset_left = -2.0
+offset_top = 245.0
+offset_right = 94.0
+offset_bottom = 269.0
 grow_vertical = 0
-text = "Exit"
+text = "Back"
 
 [node name="HUD" parent="." unique_id=38320169 instance=ExtResource("2_y08fo")]
 

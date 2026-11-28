@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://djgg0dlcis3tp" path="res://assets/ui/menu/sprite_button_quit2.png" id="9_bbqo6"]
 [ext_resource type="Texture2D" uid="uid://bww1mc38j0ug0" path="res://assets/ui/menu/sprite_button_quit1.png" id="10_d4hu8"]
 [ext_resource type="Texture2D" uid="uid://3o7ym6smsynp" path="res://assets/Logo.png" id="11_bbqo6"]
+[ext_resource type="PackedScene" uid="uid://dq6ryc5hsnpdy" path="res://scenes/menu/settings_container.tscn" id="12_d4hu8"]
 
 [node name="MainMenu" type="Control" unique_id=1633281336]
 layout_mode = 3
@@ -74,5 +75,21 @@ offset_bottom = 113.0
 grow_horizontal = 2
 texture = ExtResource("11_bbqo6")
 
+[node name="SettingsContainer" parent="." unique_id=1727381129 instance=ExtResource("12_d4hu8")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 171.0
+offset_top = 140.0
+offset_right = 305.0
+offset_bottom = 196.0
+grow_horizontal = 1
+grow_vertical = 1
+
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SettingButton" to="." method="_on_setting_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

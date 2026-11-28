@@ -25,6 +25,7 @@ text = "Fight
 "
 
 [node name="BackButton" type="Button" parent="." unique_id=100345807]
+custom_minimum_size = Vector2(66, 24)
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0

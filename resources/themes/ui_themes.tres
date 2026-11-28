@@ -1,12 +1,14 @@
 [gd_resource type="Theme" format=3 uid="uid://wwjo2dxlyyju"]
 
-[ext_resource type="Texture2D" uid="uid://dks2stsefb87n" path="res://assets/ui/sprite_button1.png" id="1_3pxd7"]
-[ext_resource type="Texture2D" uid="uid://2iskxdq75jrd" path="res://assets/ui/sprite_button0.png" id="2_rwdyt"]
-[ext_resource type="Texture2D" uid="uid://xrt508bnajr4" path="res://assets/ui/sprite_button2.png" id="3_mroyp"]
+[ext_resource type="Texture2D" uid="uid://d0hagiw5bi1mb" path="res://assets/ui/menu/sprite_button1.png" id="1_3pxd7"]
+[ext_resource type="Texture2D" uid="uid://1gsnk5cha8b2" path="res://assets/ui/menu/sprite_button0.png" id="2_rwdyt"]
+[ext_resource type="Texture2D" uid="uid://cffpien7p3sqv" path="res://assets/ui/menu/sprite_button2.png" id="3_mroyp"]
+[ext_resource type="FontFile" uid="uid://bi828i3parhfd" path="res://assets/fonts/p2p.ttf" id="4_rwdyt"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3pxd7"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plb7r"]
+content_margin_bottom = 10.0
 texture = ExtResource("1_3pxd7")
 texture_margin_left = 4.0
 texture_margin_top = 4.0
@@ -14,6 +16,7 @@ texture_margin_right = 4.0
 texture_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wx7k0"]
+content_margin_bottom = 10.0
 texture = ExtResource("2_rwdyt")
 texture_margin_left = 4.0
 texture_margin_top = 4.0
@@ -21,6 +24,7 @@ texture_margin_right = 4.0
 texture_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8lo15"]
+content_margin_bottom = 10.0
 texture = ExtResource("3_mroyp")
 texture_margin_left = 4.0
 texture_margin_top = 4.0
@@ -28,6 +32,7 @@ texture_margin_right = 4.0
 texture_margin_bottom = 4.0
 
 [resource]
+default_font = ExtResource("4_rwdyt")
 default_font_size = 8
 Button/styles/disabled = null
 Button/styles/disabled_mirrored = null
