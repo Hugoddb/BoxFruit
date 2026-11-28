@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bmv0rfuxs27cl" path="res://assets/ui/menu/sprite_button_quit0.png" id="8_1k4da"]
 [ext_resource type="Texture2D" uid="uid://djgg0dlcis3tp" path="res://assets/ui/menu/sprite_button_quit2.png" id="9_bbqo6"]
 [ext_resource type="Texture2D" uid="uid://bww1mc38j0ug0" path="res://assets/ui/menu/sprite_button_quit1.png" id="10_d4hu8"]
+[ext_resource type="Texture2D" uid="uid://3o7ym6smsynp" path="res://assets/Logo.png" id="11_bbqo6"]
 
 [node name="MainMenu" type="Control" unique_id=1633281336]
 layout_mode = 3
@@ -23,35 +24,55 @@ metadata/_edit_use_anchors_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=421690893]
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_top = -152.0
+offset_right = 96.0
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 
 [node name="PlayButton" type="TextureButton" parent="VBoxContainer" unique_id=156117431]
+custom_minimum_size = Vector2(192, 48)
 layout_mode = 2
 texture_normal = ExtResource("2_kiqgm")
 texture_pressed = ExtResource("3_hj162")
 texture_hover = ExtResource("4_xn6kt")
+ignore_texture_size = true
+stretch_mode = 5
 
 [node name="SettingButton" type="TextureButton" parent="VBoxContainer" unique_id=2003072245]
+custom_minimum_size = Vector2(192, 48)
 layout_mode = 2
 texture_normal = ExtResource("5_isoef")
 texture_pressed = ExtResource("6_qgo02")
 texture_hover = ExtResource("7_vovv2")
+ignore_texture_size = true
+stretch_mode = 5
 
 [node name="QuitButton" type="TextureButton" parent="VBoxContainer" unique_id=1582462371]
+custom_minimum_size = Vector2(192, 48)
 layout_mode = 2
 texture_normal = ExtResource("8_1k4da")
 texture_pressed = ExtResource("9_bbqo6")
 texture_hover = ExtResource("10_d4hu8")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1981333605]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -157.0
+offset_top = 4.0
+offset_right = 197.0
+offset_bottom = 115.0
+grow_horizontal = 2
+texture = ExtResource("11_bbqo6")
 
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
