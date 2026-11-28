@@ -3,6 +3,8 @@
 [node name="Gym" type="Node2D" unique_id=1449055130]
 
 [node name="Label" type="Label" parent="." unique_id=674759688]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 42.0
+offset_bottom = 25.0
 text = "GYM"

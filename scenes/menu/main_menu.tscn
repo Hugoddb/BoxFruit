@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://be6w84lu7qyiq"]
 
 [ext_resource type="Script" uid="uid://dy21wovp07x3q" path="res://scripts/menu/main_menu.gd" id="1_nl8w3"]
+[ext_resource type="Texture2D" uid="uid://cdl6g7oh4eqhj" path="res://assets/ui/menu/sprite_button_play0.png" id="2_kiqgm"]
+[ext_resource type="Texture2D" uid="uid://e6qc45nokul1" path="res://assets/ui/menu/sprite_button_play2.png" id="3_hj162"]
+[ext_resource type="Texture2D" uid="uid://de3ucguas2u31" path="res://assets/ui/menu/sprite_button_play1.png" id="4_xn6kt"]
+[ext_resource type="Texture2D" uid="uid://jmhjucqmftbe" path="res://assets/ui/menu/sprite_button_settings0.png" id="5_isoef"]
+[ext_resource type="Texture2D" uid="uid://cco05njsv5sqj" path="res://assets/ui/menu/sprite_button_settings2.png" id="6_qgo02"]
+[ext_resource type="Texture2D" uid="uid://c2n8l3e5nawba" path="res://assets/ui/menu/sprite_button_settings1.png" id="7_vovv2"]
+[ext_resource type="Texture2D" uid="uid://bmv0rfuxs27cl" path="res://assets/ui/menu/sprite_button_quit0.png" id="8_1k4da"]
+[ext_resource type="Texture2D" uid="uid://djgg0dlcis3tp" path="res://assets/ui/menu/sprite_button_quit2.png" id="9_bbqo6"]
+[ext_resource type="Texture2D" uid="uid://bww1mc38j0ug0" path="res://assets/ui/menu/sprite_button_quit1.png" id="10_d4hu8"]
 
 [node name="MainMenu" type="Control" unique_id=1633281336]
 layout_mode = 3
@@ -26,17 +35,23 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=217338066]
+[node name="PlayButton" type="TextureButton" parent="VBoxContainer" unique_id=156117431]
 layout_mode = 2
-text = "Play"
+texture_normal = ExtResource("2_kiqgm")
+texture_pressed = ExtResource("3_hj162")
+texture_hover = ExtResource("4_xn6kt")
 
-[node name="SettingButton" type="Button" parent="VBoxContainer" unique_id=129709403]
+[node name="SettingButton" type="TextureButton" parent="VBoxContainer" unique_id=2003072245]
 layout_mode = 2
-text = "Settings"
+texture_normal = ExtResource("5_isoef")
+texture_pressed = ExtResource("6_qgo02")
+texture_hover = ExtResource("7_vovv2")
 
-[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=2013848010]
+[node name="QuitButton" type="TextureButton" parent="VBoxContainer" unique_id=1582462371]
 layout_mode = 2
-text = "Quit"
+texture_normal = ExtResource("8_1k4da")
+texture_pressed = ExtResource("9_bbqo6")
+texture_hover = ExtResource("10_d4hu8")
 
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
