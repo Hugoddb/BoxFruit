@@ -67,10 +67,10 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -157.0
-offset_top = 4.0
-offset_right = 197.0
-offset_bottom = 115.0
+offset_left = -160.0
+offset_top = 2.0
+offset_right = 194.0
+offset_bottom = 113.0
 grow_horizontal = 2
 texture = ExtResource("11_bbqo6")
 
