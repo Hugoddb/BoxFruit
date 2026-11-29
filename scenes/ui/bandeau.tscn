@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/bandeau.gd" id="1_bandeau"]
+
+[node name="Bandeau" type="CanvasLayer"]
+layer = 5
+script = ExtResource("1_bandeau")
+
+[node name="Bande" type="ColorRect" parent="."]
+offset_top = 110.0
+offset_right = 480.0
+offset_bottom = 160.0
+mouse_filter = 2
+color = Color(0.106, 0.059, 0.039, 0.85)
+
+[node name="LigneHaut" type="ColorRect" parent="Bande"]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 2.0
+mouse_filter = 2
+color = Color(0.98, 0.871, 0.216, 1)
+
+[node name="LigneBas" type="ColorRect" parent="Bande"]
+layout_mode = 0
+offset_top = 48.0
+offset_right = 480.0
+offset_bottom = 50.0
+mouse_filter = 2
+color = Color(0.98, 0.871, 0.216, 1)
+
+[node name="Lignes" type="VBoxContainer" parent="Bande"]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 480.0
+offset_bottom = 48.0
+mouse_filter = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Titre" type="Label" parent="Bande/Lignes"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.106, 0.059, 0.039, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Titre"
+horizontal_alignment = 1
+
+[node name="SousTitre" type="Label" parent="Bande/Lignes"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.871, 0.216, 1)
+theme_override_colors/font_outline_color = Color(0.106, 0.059, 0.039, 1)
+theme_override_constants/outline_size = 3
+text = "Sous titre"
+horizontal_alignment = 1

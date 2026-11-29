@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://sdfpvwrge1v2" path="res://scripts/gym/gym.gd" id="1_ih2u8"]
 [ext_resource type="Texture2D" uid="uid://ccjm6pijfg5b4" path="res://assets/fond_version2.png" id="2_w02y4"]
 [ext_resource type="PackedScene" uid="uid://n8p35tup1qa1" path="res://scenes/ui/hud.tscn" id="2_y08fo"]
+[ext_resource type="Texture2D" uid="uid://duwdggkap6iom" path="res://assets/Banana_boss.png" id="3_banana"]
+[ext_resource type="Script" path="res://scripts/gym/training_bag.gd" id="4_bag"]
+[ext_resource type="Script" uid="uid://dimtt3q1y4u1u" path="res://scripts/combat/player.gd" id="5_player"]
+[ext_resource type="Texture2D" uid="uid://cl34wsmcybfdd" path="res://assets/player_punch.png" id="6_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/barre_vie.tscn" id="7_barre"]
+[ext_resource type="PackedScene" path="res://scenes/ui/bandeau.tscn" id="8_bandeau"]
 
 [node name="Gym" type="Node2D" unique_id=1449055130]
 script = ExtResource("1_ih2u8")
@@ -11,6 +17,51 @@ script = ExtResource("1_ih2u8")
 position = Vector2(239.5, 133.5)
 scale = Vector2(1.503125, 1.4722222)
 texture = ExtResource("2_w02y4")
+
+[node name="Training" type="Node2D" parent="."]
+visible = false
+
+[node name="RopeOutline" type="ColorRect" parent="Training"]
+mouse_filter = 2
+offset_left = 355.25
+offset_top = 100.0
+offset_right = 362.75
+offset_bottom = 142.0
+color = Color(0, 0.043, 0.086, 1)
+
+[node name="Rope" type="ColorRect" parent="Training"]
+mouse_filter = 2
+offset_left = 356.75
+offset_top = 100.0
+offset_right = 361.25
+offset_bottom = 142.0
+color = Color(0.294, 0.157, 0.051, 1)
+
+[node name="Bag" type="Node2D" parent="Training"]
+position = Vector2(352.25, 190)
+script = ExtResource("4_bag")
+
+[node name="Sprite2D" type="Sprite2D" parent="Training/Bag"]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("3_banana")
+hframes = 4
+
+[node name="BarreVie" parent="Training/Bag" instance=ExtResource("7_barre")]
+offset_left = -17.0
+offset_top = -136.0
+offset_right = 83.0
+offset_bottom = -112.0
+
+[node name="Player" type="Node2D" parent="Training" node_paths=PackedStringArray("cible")]
+position = Vector2(285, 196)
+script = ExtResource("5_player")
+degats = 1
+cible = NodePath("../Bag")
+
+[node name="Sprite2D" type="Sprite2D" parent="Training/Player"]
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("6_player")
+hframes = 3
 
 [node name="TrainingZone" type="Button" parent="." unique_id=242651662]
 custom_minimum_size = Vector2(66, 24)
@@ -54,6 +105,8 @@ grow_vertical = 0
 text = "Back"
 
 [node name="HUD" parent="." unique_id=38320169 instance=ExtResource("2_y08fo")]
+
+[node name="Bandeau" parent="." instance=ExtResource("8_bandeau")]
 
 [connection signal="pressed" from="TrainingZone" to="." method="_on_training_zone_pressed"]
 [connection signal="pressed" from="RingZone" to="." method="_on_ring_zone_pressed"]
