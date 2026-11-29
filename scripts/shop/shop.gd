@@ -9,7 +9,7 @@ extends Control
 const PROTEIN_PRICE : int = 50
 const POTION_PRICE : int = 100
 const CHRONO_PRICE : int= 500
-const TRAP_PRICE : int = 2500
+const TRAP_PRICE : int = 10000
 
 func _ready() -> void:
 	$proteinSlot/iconHolder/TextureButton.pressed.connect(_on_protein_pressed)

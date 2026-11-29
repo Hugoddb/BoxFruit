@@ -35,7 +35,7 @@ theme_override_font_sizes/font_size = 15
 text = "15s"
 
 [node name="Player" type="Node2D" parent="." node_paths=PackedStringArray("cible")]
-position = Vector2(181, 184)
+position = Vector2(181, 163.5)
 script = ExtResource("2_player")
 cible = NodePath("../Boss")
 

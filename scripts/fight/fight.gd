@@ -11,6 +11,8 @@ func _ready():
 	if GameState.chrono_active:
 		temps = temps + BONUS_CHRONO
 		GameState.chrono_active = false
+	if GameState.trap_active:
+		perdu("Il ne faut pas abuser", "de la potion magique")
 
 func _process(delta):
 	if fini == true:
@@ -23,10 +25,10 @@ func _process(delta):
 func _on_back_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/gym/gym.tscn")
 
-func perdu():
+func perdu(titre = "Perdu...", sous_titre = "Tu es mort"):
 	fini = true
 	GameState.tout_perdre()
-	await $Bandeau.afficher("Perdu...", "Tu es mort", 3.0)
+	await $Bandeau.afficher(titre, sous_titre, 3.0)
 	await $Bandeau.afficher("Recommence", "Plus fort à présent", 2.5)
 	get_tree().change_scene_to_file("res://scenes/menu/main_menu.tscn")
 
