@@ -2,11 +2,12 @@
 
 [ext_resource type="Script" uid="uid://bsp87qltri4oa" path="res://resources/gloves/gloves.gd" id="1_74riw"]
 [ext_resource type="Texture2D" uid="uid://n7wx1h2lvvgj" path="res://assets/ui/shop/sprite_gants2.png" id="1_m7ppa"]
+[ext_resource type="Texture2D" uid="uid://clh50xnju0nfv" path="res://assets/player_punch_white_glove.png" id="3_sprite"]
 
 [resource]
 script = ExtResource("1_74riw")
 glove_name = "Basic"
-power = 2
 price = 10
 icon = ExtResource("1_m7ppa")
+sprite = ExtResource("3_sprite")
 metadata/_custom_type_script = "uid://bsp87qltri4oa"

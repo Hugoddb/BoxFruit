@@ -2,11 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://dwpdrcfb0q061" path="res://assets/ui/shop/sprite_gants3.png" id="1_rg667"]
 [ext_resource type="Script" uid="uid://bsp87qltri4oa" path="res://resources/gloves/gloves.gd" id="2_jqdaa"]
+[ext_resource type="Texture2D" uid="uid://bxvy6euniiyoo" path="res://assets/player_punch_yellow_glove.png" id="3_sprite"]
 
 [resource]
 script = ExtResource("2_jqdaa")
 glove_name = "Banana"
-power = 25
 price = 500
 icon = ExtResource("1_rg667")
+sprite = ExtResource("3_sprite")
 metadata/_custom_type_script = "uid://bsp87qltri4oa"
