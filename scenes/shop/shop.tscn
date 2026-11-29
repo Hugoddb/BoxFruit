@@ -8,6 +8,10 @@
 [ext_resource type="Resource" uid="uid://ck1mag6pxv1tp" path="res://resources/gloves/red.tres" id="6_tp26b"]
 [ext_resource type="Resource" uid="uid://by57l7ku6l8ds" path="res://resources/gloves/banana.tres" id="7_vk20h"]
 [ext_resource type="PackedScene" uid="uid://n8p35tup1qa1" path="res://scenes/ui/hud.tscn" id="8_xcdpw"]
+[ext_resource type="Texture2D" uid="uid://b25gkicjyjnsy" path="res://assets/ui/shop/protein.png" id="9_dww4p"]
+[ext_resource type="Texture2D" uid="uid://d247xhp3pxvmu" path="res://assets/ui/shop/potion.png" id="10_g6lcs"]
+[ext_resource type="Texture2D" uid="uid://dnihe8tu1v1p5" path="res://assets/ui/shop/chrono.png" id="11_131kw"]
+[ext_resource type="Texture2D" uid="uid://b5i1su6ueplw6" path="res://assets/ui/shop/marijuana.png" id="12_xoc10"]
 
 [node name="Shop" type="Control" unique_id=1132405691]
 layout_mode = 3
@@ -110,5 +114,125 @@ grow_vertical = 1
 glove = ExtResource("7_vk20h")
 
 [node name="HUD" parent="." unique_id=38320169 instance=ExtResource("8_xcdpw")]
+
+[node name="proteinSlot" type="VBoxContainer" parent="." unique_id=665598332]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="iconHolder" type="Control" parent="proteinSlot" unique_id=1348808160]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="proteinSlot/iconHolder" unique_id=66842654]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 118.0
+offset_right = 105.0
+offset_bottom = 169.0
+texture_normal = ExtResource("9_dww4p")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="proteinSlot/iconHolder/TextureButton" unique_id=1234070080]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 51.0
+offset_right = 54.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 7
+text = "Proteine
+"
+horizontal_alignment = 1
+
+[node name="proteinSlot2" type="VBoxContainer" parent="." unique_id=1466916017]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="iconHolder" type="Control" parent="proteinSlot2" unique_id=1449710296]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="proteinSlot2/iconHolder" unique_id=1116784365]
+layout_mode = 0
+offset_left = 154.0
+offset_top = 135.0
+offset_right = 186.0
+offset_bottom = 171.0
+texture_normal = ExtResource("10_g6lcs")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="proteinSlot2/iconHolder/TextureButton" unique_id=433248871]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 35.0
+offset_right = 47.0
+offset_bottom = 55.0
+theme_override_font_sizes/font_size = 7
+text = "Potion
+"
+horizontal_alignment = 1
+
+[node name="proteinSlot3" type="VBoxContainer" parent="." unique_id=1121653477]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="iconHolder" type="Control" parent="proteinSlot3" unique_id=1585344355]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="proteinSlot3/iconHolder" unique_id=85856885]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 120.0
+offset_right = 285.0
+offset_bottom = 171.0
+texture_normal = ExtResource("11_131kw")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="proteinSlot3/iconHolder/TextureButton" unique_id=761666506]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 51.0
+offset_right = 54.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 7
+text = "Timer
+"
+horizontal_alignment = 1
+
+[node name="proteinSlot4" type="VBoxContainer" parent="." unique_id=1869184974]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="iconHolder" type="Control" parent="proteinSlot4" unique_id=717163567]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="proteinSlot4/iconHolder" unique_id=736481658]
+layout_mode = 0
+offset_left = 333.0
+offset_top = 120.0
+offset_right = 381.0
+offset_bottom = 171.0
+texture_normal = ExtResource("12_xoc10")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="proteinSlot4/iconHolder/TextureButton" unique_id=475836483]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 51.0
+offset_right = 54.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 7
+text = "Drug
+"
+horizontal_alignment = 1
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

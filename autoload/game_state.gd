@@ -6,6 +6,10 @@ signal glove_changed(glove: GloveData)
 var money: int = 4000
 var equipped_glove: GloveData = null
 var owned_gloves: Array[GloveData] = []
+var damage_level : int = 0
+var potion_level : int = 0
+var chrono_active : bool = false
+var trap_active :bool = false
 
 #Espace sous
 func add_money(amount: int) -> void:
