@@ -4,8 +4,13 @@ const BONUS_CHRONO = 30
 
 var temps = 30.0
 var fini = false
+var musique = AudioStreamPlayer.new()
 
 func _ready():
+	musique.stream = load("res://assets/sounds/musique.wav")
+	musique.volume_db = -20
+	add_child(musique)
+	musique.play()
 	var infos = GameState.liste_boss[GameState.boss_actuel]
 	temps = infos["temps"] + GameState.bonus_temps
 	if GameState.chrono_active:

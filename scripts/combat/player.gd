@@ -9,8 +9,11 @@ var etape = 0
 var chrono = 0.0
 var attaque_en_cours = false
 var sprite_mains_nues: Texture2D
+var sons_coup = [preload("res://assets/sounds/coup_1.wav"), preload("res://assets/sounds/coup_2.wav")]
+var son_coup = AudioStreamPlayer.new()
 
 func _ready():
+	add_child(son_coup)
 	sprite_mains_nues = $Sprite2D.texture
 	GameState.glove_changed.connect(changer_gant)
 	changer_gant(GameState.equipped_glove)
@@ -40,6 +43,8 @@ func _process(delta):
 				etape = 0
 			$Sprite2D.frame = frames[etape]
 			if frames[etape] == frame_qui_tape:
+				son_coup.stream = sons_coup.pick_random()
+				son_coup.play()
 				cible.prendre_degats(calculer_degats())
 
 func calculer_degats():
