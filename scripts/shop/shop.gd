@@ -57,15 +57,15 @@ func _on_trap_pressed() -> void:
 
 func refresh() -> void:
 	var next_protein : int = GameState.damage_level + 1
-	protein_label.text = "+" + str(next_protein) + " $"+ str(PROTEIN_PRICE * next_protein)
+	protein_label.text = "+" + str(next_protein) + " $"+ str(PROTEIN_PRICE * next_protein) + "\n Protein"
 	var next_potion : int= GameState.potion_level + 1
-	potion_label.text = "+" + str(next_potion * 10) + "% $" + str(POTION_PRICE * next_potion)
+	potion_label.text = "+" + str(next_potion * 10) + "% $" + str(POTION_PRICE * next_potion)+ "\n Potion"
 
 	if GameState.chrono_active:
 		chrono_label.text = "READY"
 	else:
-		chrono_label.text = "$" + str(CHRONO_PRICE)
+		chrono_label.text = "$" + str(CHRONO_PRICE) + "\n Chrono"
 	if GameState.trap_active:
 		trap_label.text = "READY"
 	else:
-		trap_label.text =  "$" + str(TRAP_PRICE)
+		trap_label.text =  "$" + str(TRAP_PRICE) + "\n ????"
