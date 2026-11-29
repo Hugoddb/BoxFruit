@@ -2,19 +2,29 @@
 
 [ext_resource type="Script" uid="uid://s53ie8xg1il" path="res://scripts/ui/hud.gd" id="1_0mwgc"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6r02a"]
+bg_color = Color(0.08, 0.08, 0.08, 1)
+
 [node name="HUD" type="CanvasLayer" unique_id=38320169]
 script = ExtResource("1_0mwgc")
 
-[node name="MoneyBox" type="HBoxContainer" parent="." unique_id=848363821]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1217616203]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -40.0
 offset_bottom = 40.0
 grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_6r02a")
 
-[node name="MoneyLabel" type="Label" parent="MoneyBox" unique_id=181420939]
+[node name="MoneyBox" type="VBoxContainer" parent="PanelContainer" unique_id=478482918]
+layout_mode = 2
+
+[node name="MoneyLabel" type="Label" parent="PanelContainer/MoneyBox" unique_id=181420939]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_constants/outline_size = 2
 text = "$0"
+
+[node name="powerLabel" type="Label" parent="PanelContainer/MoneyBox" unique_id=228417965]
+layout_mode = 2

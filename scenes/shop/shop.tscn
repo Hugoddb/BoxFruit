@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://b25gkicjyjnsy" path="res://assets/ui/shop/protein.png" id="9_dww4p"]
 [ext_resource type="Texture2D" uid="uid://d247xhp3pxvmu" path="res://assets/ui/shop/potion.png" id="10_g6lcs"]
 [ext_resource type="Texture2D" uid="uid://dnihe8tu1v1p5" path="res://assets/ui/shop/chrono.png" id="11_131kw"]
-[ext_resource type="Texture2D" uid="uid://b5i1su6ueplw6" path="res://assets/ui/shop/marijuana.png" id="12_xoc10"]
+[ext_resource type="Texture2D" uid="uid://c0va47aaiodhg" path="res://assets/ui/shop/seringue.png" id="12_dww4p"]
 
 [node name="Shop" type="Control" unique_id=1132405691]
 layout_mode = 3
@@ -145,16 +145,16 @@ text = "Proteine
 "
 horizontal_alignment = 1
 
-[node name="proteinSlot2" type="VBoxContainer" parent="." unique_id=1466916017]
+[node name="potionSlot" type="VBoxContainer" parent="." unique_id=1466916017]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="iconHolder" type="Control" parent="proteinSlot2" unique_id=1449710296]
+[node name="iconHolder" type="Control" parent="potionSlot" unique_id=1449710296]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
-[node name="TextureButton" type="TextureButton" parent="proteinSlot2/iconHolder" unique_id=1116784365]
+[node name="TextureButton" type="TextureButton" parent="potionSlot/iconHolder" unique_id=1116784365]
 layout_mode = 0
 offset_left = 154.0
 offset_top = 135.0
@@ -164,7 +164,7 @@ texture_normal = ExtResource("10_g6lcs")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="proteinSlot2/iconHolder/TextureButton" unique_id=433248871]
+[node name="Label" type="Label" parent="potionSlot/iconHolder/TextureButton" unique_id=433248871]
 layout_mode = 0
 offset_left = -17.0
 offset_top = 35.0
@@ -175,16 +175,16 @@ text = "Potion
 "
 horizontal_alignment = 1
 
-[node name="proteinSlot3" type="VBoxContainer" parent="." unique_id=1121653477]
+[node name="chronoSlot" type="VBoxContainer" parent="." unique_id=1121653477]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="iconHolder" type="Control" parent="proteinSlot3" unique_id=1585344355]
+[node name="iconHolder" type="Control" parent="chronoSlot" unique_id=1585344355]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
-[node name="TextureButton" type="TextureButton" parent="proteinSlot3/iconHolder" unique_id=85856885]
+[node name="TextureButton" type="TextureButton" parent="chronoSlot/iconHolder" unique_id=85856885]
 layout_mode = 0
 offset_left = 237.0
 offset_top = 120.0
@@ -194,7 +194,7 @@ texture_normal = ExtResource("11_131kw")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="proteinSlot3/iconHolder/TextureButton" unique_id=761666506]
+[node name="Label" type="Label" parent="chronoSlot/iconHolder/TextureButton" unique_id=761666506]
 layout_mode = 0
 offset_left = -10.0
 offset_top = 51.0
@@ -205,33 +205,33 @@ text = "Timer
 "
 horizontal_alignment = 1
 
-[node name="proteinSlot4" type="VBoxContainer" parent="." unique_id=1869184974]
+[node name="trapSlot" type="VBoxContainer" parent="." unique_id=1869184974]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="iconHolder" type="Control" parent="proteinSlot4" unique_id=717163567]
+[node name="iconHolder" type="Control" parent="trapSlot" unique_id=717163567]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
-[node name="TextureButton" type="TextureButton" parent="proteinSlot4/iconHolder" unique_id=736481658]
+[node name="TextureButton" type="TextureButton" parent="trapSlot/iconHolder" unique_id=736481658]
 layout_mode = 0
-offset_left = 333.0
-offset_top = 120.0
-offset_right = 381.0
-offset_bottom = 171.0
-texture_normal = ExtResource("12_xoc10")
+offset_left = 334.0
+offset_top = 119.0
+offset_right = 382.0
+offset_bottom = 170.0
+texture_normal = ExtResource("12_dww4p")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="proteinSlot4/iconHolder/TextureButton" unique_id=475836483]
+[node name="Label" type="Label" parent="trapSlot/iconHolder/TextureButton" unique_id=475836483]
 layout_mode = 0
-offset_left = -10.0
-offset_top = 51.0
-offset_right = 54.0
-offset_bottom = 71.0
+offset_left = -9.0
+offset_top = 50.0
+offset_right = 55.0
+offset_bottom = 70.0
 theme_override_font_sizes/font_size = 7
-text = "Drug
+text = "?????
 "
 horizontal_alignment = 1
 

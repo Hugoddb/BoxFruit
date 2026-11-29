@@ -2,7 +2,9 @@ extends Node
 
 signal new_money(valeur: int)
 signal glove_changed(glove: GloveData)
+signal power_changed
 
+const BARE_HANDS_POWER :int = 1
 var money: int = 4000
 var equipped_glove: GloveData = null
 var owned_gloves: Array[GloveData] = []
@@ -46,3 +48,13 @@ func equip_glove(glove: GloveData) -> void:
 		return
 	equipped_glove = glove
 	glove_changed.emit(glove)
+	power_changed.emit()
+	
+func get_power() -> int:
+	var power :int = BARE_HANDS_POWER
+	
+	if equipped_glove != null:
+		power = equipped_glove.power
+	power += damage_level
+	power = int(power * (1.0 + potion_level * 0.1))
+	return power
